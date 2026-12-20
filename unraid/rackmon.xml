@@ -18,7 +18,7 @@
   </Overview>
   <Category>Tools: Network:Management Status:Stable</Category>
   <WebUI>http://[IP]:[PORT:8000]/</WebUI>
-  <Icon>https://rackmon.app/assets/icon-512.png</Icon>
+  <Icon>https://raw.githubusercontent.com/rackmonsoftware-star/rackmon/main/images/shared-icon-512-icon.png</Icon>
   <ExtraParams>--restart=unless-stopped</ExtraParams>
   <Config Name="WebUI Port" Target="8000" Default="8000" Mode="tcp" Type="Port" Display="always" Required="true">8000</Config>
   <Config Name="Data" Target="/data" Default="/mnt/user/appdata/rackmon" Mode="rw" Type="Path" Display="always" Required="true">/mnt/user/appdata/rackmon</Config>
